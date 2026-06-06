@@ -1,0 +1,23 @@
+## .NET
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+
+## Logs
+logs/
+*.log
+
+## Uploads (runtime files)
+src/HospitalManagement.API/wwwroot/uploads/**/*
+!src/HospitalManagement.API/wwwroot/uploads/lab-reports/.gitkeep
+
+## IDE
+.idea/
+*.swp
+
+## Secrets
+appsettings.*.local.json
+.env
